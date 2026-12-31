@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Happy New Year 2027</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="sky" aria-label="Fireworks. Tap anywhere to launch."></canvas>
+  <main>
+    <p id="to" hidden></p>
+    <h1 id="title">Counting down to 2027</h1>
+    <div id="clock" role="timer">
+      <div><b id="d">0</b><span>days</span></div>
+      <div><b id="h">00</b><span>hours</span></div>
+      <div><b id="m">00</b><span>minutes</span></div>
+      <div><b id="s">00</b><span>seconds</span></div>
+    </div>
+    <p id="from">Tap the sky for music and fireworks.</p>
+  </main>
+  <footer>
+    <div class="names">
+      <input id="toName" maxlength="30" placeholder="Their name" aria-label="Recipient name">
+      <input id="fromName" maxlength="30" placeholder="Your name" aria-label="Your name">
+    </div>
+    <div class="buttons">
+      <button id="show" aria-pressed="false">Start show</button>
+      <button id="sound" aria-pressed="false">Sound off</button>
+      <button id="share">Share greeting</button>
+    </div>
+    <p id="status" role="status"></p>
+  </footer>
+  <noscript>Please turn on JavaScript to see the fireworks.</noscript>
+  <script src="js/audio.js"></script>
+  <script src="js/fireworks.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
